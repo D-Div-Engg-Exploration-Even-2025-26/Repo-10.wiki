@@ -1,6 +1,6 @@
                                                   PERTINENT INFORMATION  TEAM 10
 
-ELECTRONICS                                        
+ELECTRONICS                                             
 1 .Electric motors                                 
 2.Motor speed controllers                          
 3.Control panel                                     
@@ -10,7 +10,7 @@ ELECTRONICS
 7.Blower motors                                  
 8.Lighting system                                   
 
-
+Mechanical
 1. Cutter bar assembly
 2. Blade height adjustment mechanism
 3. Conveyor belt system
@@ -31,6 +31,7 @@ The FR 38 moves across the field while a horizontal blade cuts coriander near th
 [An_efficient_hydroponic_automatic_harvesting_devic.pdf](https://github.com/user-attachments/files/25943830/An_efficient_hydroponic_automatic_harvesting_devic.pdf)
 
 Some other references regarding the ground nut harvest:
+
 How can the design of a spinach harvesting machine be improved to make it more efficient, reduce damage to the leaves, and work reliably in different field conditions?”
 
 https://www.youtube.com/watch?v=dl_htaeR3zk
