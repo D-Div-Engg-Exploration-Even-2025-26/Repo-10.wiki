@@ -29,3 +29,15 @@ WORKING PRINCIPLE:
 The FR 38 moves across the field while a horizontal blade cuts coriander near the base. The cut leaves are gently lifted by a conveyor system. Air or vibration removes dirt, and the cleaned coriander is transferred directly into containers. The machine ensures precise cutting, smooth handling, and high harvesting efficiency with minimal manual labor
 
 [An_efficient_hydroponic_automatic_harvesting_devic.pdf](https://github.com/user-attachments/files/25943830/An_efficient_hydroponic_automatic_harvesting_devic.pdf)
+
+Some other references regarding the ground nut harvest:
+How can the design of a spinach harvesting machine be improved to make it more efficient, reduce damage to the leaves, and work reliably in different field conditions?”
+
+https://www.youtube.com/watch?v=dl_htaeR3zk
+
+How can the design and control system of a tractor-mounted chilli harvesting machine be improved to increase harvesting efficiency, reduce damage to the peppers, and adapt to different field conditions?”
+
+https://www.youtube.com/watch?v=fKOdk4__LOw
+
+“How can the design of a tractor-mounted orange harvesting machine be improved to make harvesting faster and reduce damage to the fruit?”
+https://www.youtube.com/shorts/bdAcmDFrP8o
