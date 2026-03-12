@@ -1,4 +1,4 @@
-# TEAM
+# Team Information
 |SL.NO|NAME|SRN|ROLL|
 |-----|----|---|----|
 |1|Mohit Amathe|01FE25BCS057|423|
